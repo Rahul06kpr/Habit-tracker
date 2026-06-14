@@ -1,0 +1,6 @@
+{
+  "name": "Habit Tracker",
+  "description": "A habit tracker with streaks, consistency scores, GitHub-style calendar heatmaps, progress analytics, reminders, and friends accountability sharing.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
